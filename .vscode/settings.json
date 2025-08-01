@@ -1,0 +1,5 @@
+{
+  "java.debug.settings.onBuildFailureProceed": true,
+  "java.search.scope": "all",
+  "git.ignoreLimitWarning": true
+}
